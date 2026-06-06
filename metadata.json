@@ -1,0 +1,6 @@
+{
+  "name": "Algorithm Visualizer 12",
+  "description": "An interactive classroom visualizer for core computer science algorithms, designed for Grade 12 Informatics in Vietnam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
